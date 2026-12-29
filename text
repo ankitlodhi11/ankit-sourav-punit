@@ -1,3 +1,18 @@
 code is good
 nothing is good but i am better 
 i know that devSecops is security 
+Images are pushed to Azure Container Registry (ACR), which acts as the private container image repository for AKS.
+
+☸️ Kubernetes Deployment
+
+Kubernetes manifests are used to deploy and expose the application.
+
+Key Kubernetes resources:
+
+Deployment – manages application pods and replicas.
+
+Service – provides stable internal application access.
+
+Ingress – manages external HTTP routing.
+
+🌐 Application Traffic Management
